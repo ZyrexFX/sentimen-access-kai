@@ -1,0 +1,61 @@
+label,rank,feature,weight
+negatif,1,jelek,1.04546
+negatif,2,buruk,0.939323
+negatif,3,tidak_jelas,0.915964
+negatif,4,aneh,0.903333
+negatif,5,tidak_bisa,0.849054
+negatif,6,tidak_ada,0.818529
+negatif,7,kecewa,0.794145
+negatif,8,sulit,0.783254
+negatif,9,parah,0.773947
+negatif,10,jam,0.744273
+negatif,11,susah,0.728234
+negatif,12,aplikasi,0.649825
+negatif,13,error,0.619255
+negatif,14,sistem,0.607076
+negatif,15,sampah,0.60163
+negatif,16,bug,0.592636
+negatif,17,tiket,0.588192
+negatif,18,lambat,0.576238
+negatif,19,basic,0.562439
+negatif,20,suruh,0.560923
+netral,1,maaf,0.89969
+netral,2,heran,0.828016
+netral,3,jaring,0.788037
+netral,4,henti,0.781983
+netral,5,refresh,0.768913
+netral,6,tolong,0.758508
+netral,7,makan,0.730815
+netral,8,banyak update,0.716028
+netral,9,belah,0.695439
+netral,10,batas,0.69259
+netral,11,rumit,0.677993
+netral,12,menu,0.640135
+netral,13,close,0.632908
+netral,14,tiket sedia,0.620412
+netral,15,android,0.617159
+netral,16,susah beli,0.616022
+netral,17,tanjung,0.612857
+netral,18,metode bayar,0.61214
+netral,19,semenjak,0.608263
+netral,20,ganggu aplikasi,0.60524
+positif,1,mudah,2.139273
+positif,2,bantu,1.436361
+positif,3,bagus,1.077071
+positif,4,nyaman,1.054214
+positif,5,keren,0.962105
+positif,6,cepat,0.953026
+positif,7,mantap,0.904505
+positif,8,layan,0.874833
+positif,9,moga,0.748103
+positif,10,praktis,0.7248
+positif,11,kai,0.700881
+positif,12,terimakasih,0.697416
+positif,13,oke,0.676328
+positif,14,mantab,0.636287
+positif,15,tambah,0.630662
+positif,16,muas,0.60591
+positif,17,alhamdulillah,0.553997
+positif,18,aplikasi bantu,0.550526
+positif,19,tingkat,0.538555
+positif,20,lancar,0.534539

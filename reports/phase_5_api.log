@@ -1,0 +1,16 @@
+INFO:     127.0.0.1:53255 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53256 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53256 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53256 - "POST /api/predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53256 - "GET /api/predictions?page_size=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53256 - "POST /api/predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53256 - "GET /api/predictions?page_size=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53256 - "POST /api/predict HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:53256 - "GET /api/reviews HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53256 - "GET /api/reviews?label=negatif HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53256 - "GET /api/stats/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53256 - "GET /api/stats/trend HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53256 - "GET /api/stats/top-words?label=negatif&n=5 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53256 - "GET /api/model/info HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53256 - "DELETE /api/predictions/3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53256 - "DELETE /api/predictions/4 HTTP/1.1" 200 OK

@@ -1,0 +1,46 @@
+Uji black-box Fase 7 — 2026-11-04T02:48:57Z
+Base URL: http://127.0.0.1:8000
+
+[PASS] S01 Health check melaporkan DB dan model siap
+       status=ok, database=connected, model=linear_svc-v1
+[PASS] S02 OpenAPI mendokumentasikan seluruh endpoint wajib
+       12 path wajib terdokumentasi
+[PASS] S03 Prediksi publik valid mengembalikan label dan probabilitas
+       label=positif, confidence=0.7125
+[PASS] S04 Prediksi menolak teks kurang dari 3 karakter
+       HTTP 422, pesan 'Teks minimal 3 karakter.'
+[PASS] S05 Prediksi menolak teks lebih dari 1.000 karakter
+       HTTP 422, pesan 'Teks maksimal 1.000 karakter.'
+[PASS] S06 Login admin berhasil dan token berlaku 8 jam
+       token bearer, role=admin, expires_in=28800
+[PASS] S07 Login dengan kata sandi salah ditolak
+       HTTP 401, pesan Indonesia yang diharapkan
+[PASS] S08 Endpoint terlindungi menolak permintaan tanpa token
+       HTTP 401, token wajib
+[PASS] S09 Endpoint terlindungi menolak token palsu
+       HTTP 401, token palsu ditolak
+[PASS] S10 Daftar ulasan mengembalikan 6.207 baris terpaginasi
+       total=6207, halaman pertama 20 baris
+[PASS] S11 Filter label negatif hanya mengembalikan negatif
+       total=3281, semua baris negatif
+[PASS] S12 Pencarian 'tiket' + negatif mengembalikan 1.206 ulasan
+       total=1206 untuk 'tiket' + negatif
+[PASS] S13 Filter label tidak valid ditolak dengan pesan jelas
+       HTTP 400, label tidak valid ditolak
+[PASS] S14 Paginasi ulasan konsisten dan tidak tumpang tindih
+       page_size=5, total_pages=1242, halaman unik
+[PASS] S15 Prediksi massal CSV memproses baris valid dan mencatat baris gagal
+       4 baris: 3 berhasil, 1 gagal (teks 'OK')
+[PASS] S16 Prediksi massal menolak CSV tanpa kolom 'text'
+       HTTP 400, kolom 'text' wajib
+[PASS] S17 Prediksi massal mewajibkan token admin
+       HTTP 401 tanpa token
+[PASS] S18 Ringkasan statistik cocok dengan basis data
+       total=6207, distribusi={'positif': 2403, 'netral': 523, 'negatif': 3281}, rata-rata rating=2.74
+[PASS] S19 Tren bulanan konsisten dan mencakup seluruh ulasan
+       12 bulan, jumlah=6207
+[PASS] S20 Info model menampilkan metrik sebenarnya dan keterbatasan
+       linear_svc v1, CV=0.6001, test macro-F1=0.5635, 3 model dibandingkan
+
+Ringkasan: 20/20 lulus, 0 gagal
+Pembersihan: {'baseline_predictions': 0, 'created_during_test': 4, 'deleted': 4, 'remaining_new_predictions': 0}

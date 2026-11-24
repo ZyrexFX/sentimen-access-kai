@@ -1,0 +1,248 @@
+{
+  "negatif": [
+    {
+      "feature": "jelek",
+      "weight": 1.04546
+    },
+    {
+      "feature": "buruk",
+      "weight": 0.939323
+    },
+    {
+      "feature": "tidak_jelas",
+      "weight": 0.915964
+    },
+    {
+      "feature": "aneh",
+      "weight": 0.903333
+    },
+    {
+      "feature": "tidak_bisa",
+      "weight": 0.849054
+    },
+    {
+      "feature": "tidak_ada",
+      "weight": 0.818529
+    },
+    {
+      "feature": "kecewa",
+      "weight": 0.794145
+    },
+    {
+      "feature": "sulit",
+      "weight": 0.783254
+    },
+    {
+      "feature": "parah",
+      "weight": 0.773947
+    },
+    {
+      "feature": "jam",
+      "weight": 0.744273
+    },
+    {
+      "feature": "susah",
+      "weight": 0.728234
+    },
+    {
+      "feature": "aplikasi",
+      "weight": 0.649825
+    },
+    {
+      "feature": "error",
+      "weight": 0.619255
+    },
+    {
+      "feature": "sistem",
+      "weight": 0.607076
+    },
+    {
+      "feature": "sampah",
+      "weight": 0.60163
+    },
+    {
+      "feature": "bug",
+      "weight": 0.592636
+    },
+    {
+      "feature": "tiket",
+      "weight": 0.588192
+    },
+    {
+      "feature": "lambat",
+      "weight": 0.576238
+    },
+    {
+      "feature": "basic",
+      "weight": 0.562439
+    },
+    {
+      "feature": "suruh",
+      "weight": 0.560923
+    }
+  ],
+  "netral": [
+    {
+      "feature": "maaf",
+      "weight": 0.89969
+    },
+    {
+      "feature": "heran",
+      "weight": 0.828016
+    },
+    {
+      "feature": "jaring",
+      "weight": 0.788037
+    },
+    {
+      "feature": "henti",
+      "weight": 0.781983
+    },
+    {
+      "feature": "refresh",
+      "weight": 0.768913
+    },
+    {
+      "feature": "tolong",
+      "weight": 0.758508
+    },
+    {
+      "feature": "makan",
+      "weight": 0.730815
+    },
+    {
+      "feature": "banyak update",
+      "weight": 0.716028
+    },
+    {
+      "feature": "belah",
+      "weight": 0.695439
+    },
+    {
+      "feature": "batas",
+      "weight": 0.69259
+    },
+    {
+      "feature": "rumit",
+      "weight": 0.677993
+    },
+    {
+      "feature": "menu",
+      "weight": 0.640135
+    },
+    {
+      "feature": "close",
+      "weight": 0.632908
+    },
+    {
+      "feature": "tiket sedia",
+      "weight": 0.620412
+    },
+    {
+      "feature": "android",
+      "weight": 0.617159
+    },
+    {
+      "feature": "susah beli",
+      "weight": 0.616022
+    },
+    {
+      "feature": "tanjung",
+      "weight": 0.612857
+    },
+    {
+      "feature": "metode bayar",
+      "weight": 0.61214
+    },
+    {
+      "feature": "semenjak",
+      "weight": 0.608263
+    },
+    {
+      "feature": "ganggu aplikasi",
+      "weight": 0.60524
+    }
+  ],
+  "positif": [
+    {
+      "feature": "mudah",
+      "weight": 2.139273
+    },
+    {
+      "feature": "bantu",
+      "weight": 1.436361
+    },
+    {
+      "feature": "bagus",
+      "weight": 1.077071
+    },
+    {
+      "feature": "nyaman",
+      "weight": 1.054214
+    },
+    {
+      "feature": "keren",
+      "weight": 0.962105
+    },
+    {
+      "feature": "cepat",
+      "weight": 0.953026
+    },
+    {
+      "feature": "mantap",
+      "weight": 0.904505
+    },
+    {
+      "feature": "layan",
+      "weight": 0.874833
+    },
+    {
+      "feature": "moga",
+      "weight": 0.748103
+    },
+    {
+      "feature": "praktis",
+      "weight": 0.7248
+    },
+    {
+      "feature": "kai",
+      "weight": 0.700881
+    },
+    {
+      "feature": "terimakasih",
+      "weight": 0.697416
+    },
+    {
+      "feature": "oke",
+      "weight": 0.676328
+    },
+    {
+      "feature": "mantab",
+      "weight": 0.636287
+    },
+    {
+      "feature": "tambah",
+      "weight": 0.630662
+    },
+    {
+      "feature": "muas",
+      "weight": 0.60591
+    },
+    {
+      "feature": "alhamdulillah",
+      "weight": 0.553997
+    },
+    {
+      "feature": "aplikasi bantu",
+      "weight": 0.550526
+    },
+    {
+      "feature": "tingkat",
+      "weight": 0.538555
+    },
+    {
+      "feature": "lancar",
+      "weight": 0.534539
+    }
+  ]
+}

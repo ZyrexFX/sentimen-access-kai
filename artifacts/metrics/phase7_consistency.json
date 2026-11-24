@@ -1,0 +1,110 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "check": "model terpilih linear_svc v1",
+      "status": "pass",
+      "detail": "linear_svc v1"
+    },
+    {
+      "check": "CV macro-F1 0,6001",
+      "status": "pass",
+      "detail": "0.6001"
+    },
+    {
+      "check": "dataset 6.207 = 4.965 latih + 1.242 uji",
+      "status": "pass",
+      "detail": "6207 / 4965 / 1242"
+    },
+    {
+      "check": "distribusi label 3.281 / 2.403 / 523",
+      "status": "pass",
+      "detail": "{'negatif': 3281, 'positif': 2403, 'netral': 523}"
+    },
+    {
+      "check": "metrik uji LinearSVC sesuai artefak",
+      "status": "pass",
+      "detail": "akurasi=0.81, macro-F1=0.5635, weighted-F1=0.7741"
+    },
+    {
+      "check": "jumlah support per kelas = 1.242",
+      "status": "pass",
+      "detail": "{'positif': 481, 'netral': 105, 'negatif': 656}"
+    },
+    {
+      "check": "jumlah confusion matrix = 1.242",
+      "status": "pass",
+      "detail": "[[390, 0, 91], [14, 0, 91], [40, 0, 616]]"
+    },
+    {
+      "check": "tiga model dibandingkan, LinearSVC terbaik menurut CV",
+      "status": "pass",
+      "detail": "best=linear_svc, model=3"
+    },
+    {
+      "check": "evaluasi data uji terkunci satu kali",
+      "status": "pass",
+      "detail": "evaluated_at=2026-11-02T12:15:49+07:00"
+    },
+    {
+      "check": "basis data berisi 6.207 ulasan",
+      "status": "pass",
+      "detail": "6207"
+    },
+    {
+      "check": "distribusi label basis data cocok",
+      "status": "pass",
+      "detail": "{'negatif': 3281, 'positif': 2403, 'netral': 523}"
+    },
+    {
+      "check": "split basis data 4.965 latih / 1.242 uji",
+      "status": "pass",
+      "detail": "{'train': 4965, 'test': 1242}"
+    },
+    {
+      "check": "satu akun admin tanpa akun lain",
+      "status": "pass",
+      "detail": "users=1, admin=1"
+    },
+    {
+      "check": "satu model aktif linear_svc",
+      "status": "pass",
+      "detail": "[('linear_svc', 'v1')]"
+    },
+    {
+      "check": "tidak ada prediksi artefak uji tersisa",
+      "status": "pass",
+      "detail": "0"
+    },
+    {
+      "check": "README menyebut 0,6001 dan 0,5635",
+      "status": "pass",
+      "detail": "kedua angka ada"
+    },
+    {
+      "check": "README menyatakan target tidak tercapai",
+      "status": "pass",
+      "detail": "pernyataan jujur ada"
+    },
+    {
+      "check": "laporan Fase 6 memuat angka yang sama",
+      "status": "pass",
+      "detail": "konsisten"
+    },
+    {
+      "check": "metodologi memuat angka yang sama",
+      "status": "pass",
+      "detail": "konsisten"
+    },
+    {
+      "check": "laporan Fase 7 tersedia",
+      "status": "pass",
+      "detail": "reports/phase_7.md ada"
+    }
+  ],
+  "summary": {
+    "total": 20,
+    "passed": 20,
+    "failed": 0
+  }
+}

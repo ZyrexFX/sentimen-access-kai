@@ -1,0 +1,36 @@
+{
+  "generated_at": "2026-11-02T11:31:46.044738+07:00",
+  "raw_count": 10000,
+  "after_dedupe": 10000,
+  "duplicates_removed": 0,
+  "empty_removed": 0,
+  "short_removed": 3205,
+  "non_indonesian_removed": 219,
+  "ambiguous_count": 362,
+  "final_count": 6214,
+  "date_min": "2025-12-21 18:58:47",
+  "date_max": "2026-11-01 11:17:59",
+  "rating_counts": {
+    "1": 2764,
+    "2": 517,
+    "3": 524,
+    "4": 374,
+    "5": 2035
+  },
+  "rating_mean": 2.7424,
+  "word_count_mean": 17.1,
+  "word_count_median": 12.0,
+  "word_count_max": 96,
+  "top_versions": {
+    "(tidak diketahui)": 1264,
+    "6.17.1": 1022,
+    "6.19.6": 725,
+    "6.16.0": 634,
+    "6.19.1": 553,
+    "6.18.4": 373,
+    "6.17.0": 362,
+    "6.19.5": 291,
+    "6.15.4": 228,
+    "6.15.3": 107
+  }
+}

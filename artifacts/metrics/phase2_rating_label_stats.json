@@ -1,0 +1,33 @@
+{
+  "generated_at": "2026-11-02T12:09:05+07:00",
+  "consent": true,
+  "consent_note": "Pengguna menyetujui pemakaian label berbasis rating secara eksplisit.",
+  "label_source": "rating_fallback",
+  "mapping": {
+    "1-2": "negatif",
+    "3": "netral",
+    "4-5": "positif"
+  },
+  "total_labeled": 6207,
+  "distribution": {
+    "positif": {
+      "count": 2403,
+      "percent": 38.71
+    },
+    "netral": {
+      "count": 523,
+      "percent": 8.43
+    },
+    "negatif": {
+      "count": 3281,
+      "percent": 52.86
+    }
+  },
+  "imbalance_ratio_max_min": 6.27,
+  "limitations": [
+    "Label berasal dari rating, bukan verifikasi isi teks.",
+    "Kesesuaian rating dengan label manual (Cohen's kappa) tidak dapat diukur karena pelabelan manual tidak dilakukan.",
+    "Ulasan sarkastik dan ulasan campuran berpotensi salah label.",
+    "Hasil model mencerminkan kualitas label rating, bukan kualitas sentimen sebenarnya."
+  ]
+}

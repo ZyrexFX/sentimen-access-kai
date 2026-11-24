@@ -1,0 +1,101 @@
+{
+  "generated_at": "2026-11-02T11:39:01.519564+07:00",
+  "input_rows": 6214,
+  "output_rows": 6214,
+  "raw_word_mean": 17.1,
+  "clean_token_mean": 9.49,
+  "empty_after_cleaning": 7,
+  "vocabulary_size": 5482,
+  "negation_token_count": 4491,
+  "top_20_tokens": [
+    [
+      "aplikasi",
+      2561
+    ],
+    [
+      "tiket",
+      2545
+    ],
+    [
+      "tidak_bisa",
+      1359
+    ],
+    [
+      "kai",
+      1059
+    ],
+    [
+      "kereta",
+      1026
+    ],
+    [
+      "pesan",
+      901
+    ],
+    [
+      "mudah",
+      845
+    ],
+    [
+      "banget",
+      703
+    ],
+    [
+      "bayar",
+      669
+    ],
+    [
+      "beli",
+      664
+    ],
+    [
+      "tolong",
+      641
+    ],
+    [
+      "jadwal",
+      629
+    ],
+    [
+      "error",
+      627
+    ],
+    [
+      "baik",
+      546
+    ],
+    [
+      "tidak_ada",
+      494
+    ],
+    [
+      "susah",
+      454
+    ],
+    [
+      "bagus",
+      445
+    ],
+    [
+      "bantu",
+      442
+    ],
+    [
+      "update",
+      439
+    ],
+    [
+      "pakai",
+      427
+    ]
+  ],
+  "lexicon_source": "https://github.com/nasalsabila/kamus-alay",
+  "negation_words": [
+    "belum",
+    "bukan",
+    "jangan",
+    "kurang",
+    "tanpa",
+    "tidak"
+  ]
+}

@@ -1,0 +1,22 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+mysql-data/
+.mysql-local.ini
+.env
+# Data besar tidak diunggah, kecuali kamus slang yang dibutuhkan saat prediksi.
+data/*
+!data/lexicon/
+!data/lexicon/**
+docs/
+artifacts/
+reports/
+tests/
+ml/
+notebooks/
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+.vercel/

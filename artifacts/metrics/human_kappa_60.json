@@ -1,0 +1,101 @@
+{
+  "generated_at": "2026-11-06T17:37:32+07:00",
+  "sample_file": "data\\labeling\\pilot_reliability_60.csv",
+  "key_file": "data\\labeling\\pilot_reliability_60_key.csv",
+  "first_file": "data\\labeling\\pilot_reliability_60_labels_1.csv",
+  "second_file": "data\\labeling\\pilot_reliability_60_labels_2.csv",
+  "compared_reviews": 60,
+  "unlabeled": 0,
+  "cohen_kappa_human": 0.9249,
+  "percent_agreement": 95.0,
+  "labels": [
+    "positif",
+    "netral",
+    "negatif"
+  ],
+  "confusion_matrix_rows_label_1_cols_label_2": [
+    [
+      20,
+      0,
+      0
+    ],
+    [
+      1,
+      17,
+      1
+    ],
+    [
+      0,
+      1,
+      20
+    ]
+  ],
+  "distribution_label_1": {
+    "positif": 20,
+    "netral": 19,
+    "negatif": 21
+  },
+  "distribution_label_2": {
+    "positif": 21,
+    "netral": 18,
+    "negatif": 21
+  },
+  "per_class": {
+    "positif": {
+      "pelabel_1": 20,
+      "pelabel_2": 21,
+      "both": 20,
+      "only_pelabel_1": 0,
+      "only_pelabel_2": 1,
+      "agreement_percent": 95.24
+    },
+    "netral": {
+      "pelabel_1": 19,
+      "pelabel_2": 18,
+      "both": 17,
+      "only_pelabel_1": 2,
+      "only_pelabel_2": 1,
+      "agreement_percent": 85.0
+    },
+    "negatif": {
+      "pelabel_1": 21,
+      "pelabel_2": 21,
+      "both": 20,
+      "only_pelabel_1": 1,
+      "only_pelabel_2": 1,
+      "agreement_percent": 90.91
+    }
+  },
+  "per_stratum": {
+    "negatif_biasa": {
+      "n": 6,
+      "agreement_percent": 100.0,
+      "kappa": null
+    },
+    "negatif_kontradiktif": {
+      "n": 3,
+      "agreement_percent": 66.67,
+      "kappa": null
+    },
+    "netral": {
+      "n": 17,
+      "agreement_percent": 100.0,
+      "kappa": 1.0
+    },
+    "positif_biasa": {
+      "n": 27,
+      "agreement_percent": 92.59,
+      "kappa": 0.8307
+    },
+    "positif_kontradiktif": {
+      "n": 7,
+      "agreement_percent": 100.0,
+      "kappa": 1.0
+    }
+  },
+  "disagreement_examples": 3,
+  "disagreement_file": "artifacts\\metrics\\human_kappa_60_disagreements.csv",
+  "target_kappa": 0.6,
+  "target_met": true,
+  "interpretation": "Kappa mengukur keandalan label antar-manusia. Nilai <0,40 lemah; 0,40-0,60 sedang; >0,60 baik. Nilai rendah berarti panduan belum cukup jelas atau pelabel belum konsisten."
+}

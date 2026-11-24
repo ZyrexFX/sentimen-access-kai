@@ -1,0 +1,89 @@
+{
+  "status": "passed",
+  "executed_at": "2026-11-04T02:51:36.192Z",
+  "base_url": "http://localhost:5173",
+  "browser": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+  "viewport": "1440x1000 (desktop), 390x844 (mobile)",
+  "steps": [
+    {
+      "name": "Halaman prediksi publik tampil",
+      "status": "pass",
+      "detail": "judul, form, dan status API terlihat"
+    },
+    {
+      "name": "Prediksi tunggal berjalan",
+      "status": "pass",
+      "detail": "hasil dan probabilitas tampil"
+    },
+    {
+      "name": "Rute admin terlindungi",
+      "status": "pass",
+      "detail": "dialihkan ke halaman masuk"
+    },
+    {
+      "name": "Login salah ditolak dengan pesan",
+      "status": "pass",
+      "detail": "pesan galat tampil tanpa masuk"
+    },
+    {
+      "name": "Login admin dan dashboard tampil",
+      "status": "pass",
+      "detail": "statistik, grafik, dan tabel distribusi tampil"
+    },
+    {
+      "name": "Halaman ulasan, filter, dan detail",
+      "status": "pass",
+      "detail": "1206 ulasan cocok, detail terbuka"
+    },
+    {
+      "name": "Prediksi massal CSV dan unduh hasil",
+      "status": "pass",
+      "detail": "3 berhasil, 1 gagal, CSV terunduh"
+    },
+    {
+      "name": "Riwayat prediksi dan hapus satu catatan",
+      "status": "pass",
+      "detail": "4 catatan di halaman, id 68 dihapus"
+    },
+    {
+      "name": "Halaman model dan metrik",
+      "status": "pass",
+      "detail": "metrik, perbandingan, dan matriks konfusi tampil"
+    },
+    {
+      "name": "Keluar dan sesi dibersihkan",
+      "status": "pass",
+      "detail": "token terhapus, rute admin kembali terkunci"
+    },
+    {
+      "name": "Tampilan seluler dan menu",
+      "status": "pass",
+      "detail": "tata letak 390 px dan menu seluler berfungsi"
+    }
+  ],
+  "screenshots": [
+    "docs/figures/phase7-01-prediksi-publik.png",
+    "docs/figures/phase7-02-hasil-prediksi.png",
+    "docs/figures/phase7-03-login.png",
+    "docs/figures/phase7-04-dashboard.png",
+    "docs/figures/phase7-05-ulasan-filter.png",
+    "docs/figures/phase7-06-prediksi-massal.png",
+    "docs/figures/phase7-07-riwayat.png",
+    "docs/figures/phase7-08-model.png",
+    "docs/figures/phase7-09-mobile-menu.png"
+  ],
+  "expected_responses": [
+    "/api/auth/login (401)"
+  ],
+  "console_errors": [
+    "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+  ],
+  "failed_responses": [
+    {
+      "status": 401,
+      "url": "http://127.0.0.1:8000/api/auth/login"
+    }
+  ],
+  "unexpected_console_errors": [],
+  "unexpected_responses": []
+}

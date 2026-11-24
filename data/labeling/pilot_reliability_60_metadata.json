@@ -1,0 +1,29 @@
+{
+  "generated_at": "2026-11-06T17:27:49+07:00",
+  "source": "data/labeling/pilot_300.csv + pilot_300_labels.csv",
+  "seed": 42,
+  "sample_size": 60,
+  "composition": {
+    "netral": {
+      "requested": 20,
+      "selected": 20,
+      "pool": 28
+    },
+    "positif": {
+      "requested": 20,
+      "selected": 20,
+      "pool": 51
+    },
+    "negatif": {
+      "requested": 20,
+      "selected": 20,
+      "pool": 221
+    }
+  },
+  "notes": [
+    "Rating dan saran rating dikosongkan agar pelabel tidak terpengaruh.",
+    "Strata hanya disimpan di berkas kunci, bukan di berkas pelabelan.",
+    "Netral dan positif sengaja diperbanyak; proporsi bukan estimasi populasi.",
+    "Berkas kunci tidak boleh diberikan kepada pelabel."
+  ]
+}

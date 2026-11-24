@@ -1,0 +1,9 @@
+INFO:     127.0.0.1:51840 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51840 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51840 - "POST /api/predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51840 - "GET /api/predictions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51841 - "POST /api/admin/reviews/import HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51840 - "GET /api/reviews HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51840 - "GET /api/stats/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51840 - "GET /api/model/info HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51840 - "GET /api/health HTTP/1.1" 200 OK

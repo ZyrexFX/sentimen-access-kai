@@ -1,0 +1,45 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "check": "path yang dirujuk README tersedia",
+      "status": "pass",
+      "detail": "semua ada"
+    },
+    {
+      "check": "variabel .env.example lengkap",
+      "status": "pass",
+      "detail": "semua ada"
+    },
+    {
+      "check": "frontend/.env.example memiliki VITE_API_URL",
+      "status": "pass",
+      "detail": "ada"
+    },
+    {
+      "check": "skrip npm front-end tersedia",
+      "status": "pass",
+      "detail": "semua ada"
+    },
+    {
+      "check": "dependensi front-end sesuai README",
+      "status": "pass",
+      "detail": "semua ada"
+    },
+    {
+      "check": "angka README cocok dengan model_card.json",
+      "status": "pass",
+      "detail": "cocok"
+    },
+    {
+      "check": "jumlah tes sesuai README (34 API, 43 total)",
+      "status": "pass",
+      "detail": "API=34, pra-pemrosesan=9, total=43"
+    }
+  ],
+  "summary": {
+    "total": 7,
+    "passed": 7,
+    "failed": 0
+  }
+}

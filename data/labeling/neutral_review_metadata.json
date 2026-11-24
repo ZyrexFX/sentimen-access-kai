@@ -1,0 +1,14 @@
+{
+  "generated_at": "2026-11-08T10:30:17+07:00",
+  "source_sample": "data/labeling/neutral_relabel.csv",
+  "source_labels": "data/labeling/neutral_relabel_labels.csv",
+  "review_rows": 37,
+  "initial_label": "netral",
+  "notes": [
+    "Hanya 37 teks yang sebelumnya ditandai netral.",
+    "Label awal netral; ubah hanya jika teks memuat polaritas.",
+    "Rating dan label lama disembunyikan saat review.",
+    "Aturan: netral hanya jika tidak ada polaritas sama sekali.",
+    "Campuran pujian+keluhan mengikuti polaritas dominan, lalu kalimat penutup, lalu negatif."
+  ]
+}

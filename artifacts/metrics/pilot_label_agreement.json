@@ -1,0 +1,78 @@
+{
+  "generated_at": "2026-11-06T17:22:16+07:00",
+  "sample_file": "data\\labeling\\pilot_300.csv",
+  "labels_file": "data\\labeling\\pilot_300_labels.csv",
+  "compared_reviews": 300,
+  "unlabeled_in_sample": 0,
+  "cohen_kappa_rating_vs_text": 0.2433,
+  "percent_agreement": 49.33,
+  "labels": [
+    "positif",
+    "netral",
+    "negatif"
+  ],
+  "confusion_matrix_rows_rating_cols_text": [
+    [
+      48,
+      14,
+      35
+    ],
+    [
+      2,
+      8,
+      94
+    ],
+    [
+      1,
+      6,
+      92
+    ]
+  ],
+  "rating_label_distribution": {
+    "positif": 97,
+    "netral": 104,
+    "negatif": 99
+  },
+  "text_label_distribution": {
+    "positif": 51,
+    "netral": 28,
+    "negatif": 221
+  },
+  "per_stratum": {
+    "kontradiksi_label": {
+      "n": 16,
+      "agreement_percent": 62.5,
+      "kappa": 0.36
+    },
+    "negatif_biasa": {
+      "n": 57,
+      "agreement_percent": 98.25,
+      "kappa": null
+    },
+    "negatif_kontradiktif": {
+      "n": 35,
+      "agreement_percent": 82.86,
+      "kappa": null
+    },
+    "netral": {
+      "n": 100,
+      "agreement_percent": 8.0,
+      "kappa": null
+    },
+    "positif_biasa": {
+      "n": 57,
+      "agreement_percent": 75.44,
+      "kappa": null
+    },
+    "positif_kontradiktif": {
+      "n": 35,
+      "agreement_percent": 5.71,
+      "kappa": null
+    }
+  },
+  "disagreement_examples": 152,
+  "disagreement_file": "artifacts\\metrics\\pilot_label_disagreements.csv",
+  "target_kappa": 0.6,
+  "target_met": false,
+  "interpretation": "Kappa mengukur kesesuaian label rating dengan label teks. Nilai rendah berarti rating bukan pengganti yang baik untuk label sentimen teks."
+}

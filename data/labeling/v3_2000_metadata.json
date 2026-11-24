@@ -1,0 +1,44 @@
+{
+  "generated_at": "2026-11-06T17:40:38+07:00",
+  "source": "data/processed/reviews_labeled.csv",
+  "split": "train only",
+  "test_rows_ignored": 1242,
+  "train_rows": 4965,
+  "train_unique_texts": 4706,
+  "pilot_texts_excluded": 300,
+  "pool_unique_after_exclusion": 4406,
+  "sample_size": 2000,
+  "seed": 42,
+  "allocation_by_rating": {
+    "1": 960,
+    "2": 172,
+    "3": 138,
+    "4": 118,
+    "5": 612
+  },
+  "rating_distribution_pool": {
+    "1": 2116,
+    "2": 378,
+    "3": 305,
+    "4": 259,
+    "5": 1348
+  },
+  "stratum_distribution": {
+    "negatif_biasa": 999,
+    "positif_biasa": 638,
+    "netral": 138,
+    "negatif_kontradiktif": 133,
+    "positif_kontradiktif": 92
+  },
+  "notes": [
+    "Hanya split latih lama; test set resmi 1.242 baris tidak dipakai.",
+    "Satu teks hanya muncul sekali (deduplikasi content_clean).",
+    "Teks pilot 300 dikeluarkan agar label diagnostik tidak bercampur.",
+    "Rating dikosongkan di berkas pelabelan; kunci audit terpisah.",
+    "Alokasi proporsional terhadap distribusi rating teks unik.",
+    "Sampel tetap disimpan untuk reproduksi, tetapi tidak dipakai melatih model."
+  ],
+  "status": "cancelled",
+  "cancelled_at": "2026-11-06T17:42:31+07:00",
+  "cancelled_reason": "Pengguna membatalkan relabeling 2.000 ulasan karena waktu dan tenaga; tidak ada label v3 yang tersimpan."
+}

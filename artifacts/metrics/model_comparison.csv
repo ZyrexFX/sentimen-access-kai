@@ -1,0 +1,4 @@
+model,accuracy,precision_macro,recall_macro,f1_macro,f1_weighted,fit_seconds,predict_seconds,predict_ms_per_review
+multinomial_nb,0.8108,0.7212,0.5842,0.5693,0.7759,22.32,0.0417,0.0336
+linear_svc,0.81,0.5501,0.5833,0.5635,0.7741,30.52,0.2068,0.1665
+logistic_regression,0.748,0.6127,0.611,0.6088,0.7613,35.86,0.0622,0.0501

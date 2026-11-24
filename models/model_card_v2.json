@@ -1,0 +1,313 @@
+{
+  "name": "logistic_regression_word",
+  "version": "v2",
+  "trained_at": "2026-11-06T16:48:44+07:00",
+  "label_source": "rating_fallback",
+  "manual_labeling": false,
+  "cohen_kappa": null,
+  "inference_input": "text_only",
+  "preprocessing": "clean_text (core/preprocess.py)",
+  "hyperparameters": {
+    "clf__C": 1.0,
+    "clf__class_weight": "balanced",
+    "tfidf__max_features": 10000,
+    "tfidf__min_df": 2
+  },
+  "cv_macro_f1": 0.6031,
+  "cv_macro_f1_std": 0.0168,
+  "cv_accuracy": 0.7355,
+  "cv_per_class": {
+    "positif": {
+      "precision": 0.8709,
+      "recall": 0.7721,
+      "f1": 0.8185,
+      "support": 1922
+    },
+    "netral": {
+      "precision": 0.1708,
+      "recall": 0.2608,
+      "f1": 0.2064,
+      "support": 418
+    },
+    "negatif": {
+      "precision": 0.785,
+      "recall": 0.7844,
+      "f1": 0.7847,
+      "support": 2625
+    }
+  },
+  "cv_confusion_matrix": {
+    "labels": [
+      "positif",
+      "netral",
+      "negatif"
+    ],
+    "matrix": [
+      [
+        1484,
+        129,
+        309
+      ],
+      [
+        54,
+        109,
+        255
+      ],
+      [
+        166,
+        400,
+        2059
+      ]
+    ]
+  },
+  "grouped_cv_macro_f1": 0.6003,
+  "grouped_cv_per_class": {
+    "positif": {
+      "precision": 0.876,
+      "recall": 0.7752,
+      "f1": 0.8225,
+      "support": 1922
+    },
+    "netral": {
+      "precision": 0.1636,
+      "recall": 0.2536,
+      "f1": 0.1989,
+      "support": 418
+    },
+    "negatif": {
+      "precision": 0.781,
+      "recall": 0.7783,
+      "f1": 0.7796,
+      "support": 2625
+    }
+  },
+  "dataset": {
+    "total_labeled": 6207,
+    "train": 4965,
+    "test": 1242,
+    "distribution_train": {
+      "negatif": 2625,
+      "positif": 1922,
+      "netral": 418
+    },
+    "test_used_for_training_or_selection": false
+  },
+  "library_versions": {
+    "scikit-learn": "1.5.2",
+    "pandas": "2.2.3",
+    "numpy": "1.26.4",
+    "joblib": "1.4.2",
+    "PySastrawi": "1.2.0",
+    "nltk": "3.9.1",
+    "python": "3.11.5"
+  },
+  "candidates": [
+    {
+      "model": "logistic_regression_word",
+      "best_params": {
+        "clf__C": 1.0,
+        "clf__class_weight": "balanced",
+        "tfidf__max_features": 10000,
+        "tfidf__min_df": 2
+      },
+      "best_cv_macro_f1": 0.6031,
+      "best_cv_std": 0.0168,
+      "oof_macro_f1": 0.6032,
+      "oof_per_class": {
+        "positif": {
+          "precision": 0.8709,
+          "recall": 0.7721,
+          "f1": 0.8185,
+          "support": 1922
+        },
+        "netral": {
+          "precision": 0.1708,
+          "recall": 0.2608,
+          "f1": 0.2064,
+          "support": 418
+        },
+        "negatif": {
+          "precision": 0.785,
+          "recall": 0.7844,
+          "f1": 0.7847,
+          "support": 2625
+        }
+      }
+    },
+    {
+      "model": "logistic_regression_word_char",
+      "best_params": {
+        "clf__C": 0.5,
+        "clf__class_weight": "balanced",
+        "features__char__max_features": 30000
+      },
+      "best_cv_macro_f1": 0.603,
+      "best_cv_std": 0.0122,
+      "oof_macro_f1": 0.6031,
+      "oof_per_class": {
+        "positif": {
+          "precision": 0.8836,
+          "recall": 0.7742,
+          "f1": 0.8253,
+          "support": 1922
+        },
+        "netral": {
+          "precision": 0.16,
+          "recall": 0.2679,
+          "f1": 0.2004,
+          "support": 418
+        },
+        "negatif": {
+          "precision": 0.7904,
+          "recall": 0.7771,
+          "f1": 0.7837,
+          "support": 2625
+        }
+      }
+    },
+    {
+      "model": "linear_svc_word",
+      "best_params": {
+        "clf__C": 0.1,
+        "clf__class_weight": "balanced",
+        "tfidf__max_features": 10000,
+        "tfidf__min_df": 5
+      },
+      "best_cv_macro_f1": 0.6026,
+      "best_cv_std": 0.0133,
+      "oof_macro_f1": 0.6024,
+      "oof_per_class": {
+        "positif": {
+          "precision": 0.8842,
+          "recall": 0.7747,
+          "f1": 0.8258,
+          "support": 1922
+        },
+        "netral": {
+          "precision": 0.2,
+          "recall": 0.1268,
+          "f1": 0.1552,
+          "support": 418
+        },
+        "negatif": {
+          "precision": 0.7725,
+          "recall": 0.8876,
+          "f1": 0.8261,
+          "support": 2625
+        }
+      }
+    },
+    {
+      "model": "complement_nb_word",
+      "best_params": {
+        "clf__alpha": 0.1,
+        "tfidf__max_features": 10000,
+        "tfidf__min_df": 2
+      },
+      "best_cv_macro_f1": 0.5827,
+      "best_cv_std": 0.0111,
+      "oof_macro_f1": 0.5826,
+      "oof_per_class": {
+        "positif": {
+          "precision": 0.8582,
+          "recall": 0.7841,
+          "f1": 0.8195,
+          "support": 1922
+        },
+        "netral": {
+          "precision": 0.1792,
+          "recall": 0.0742,
+          "f1": 0.1049,
+          "support": 418
+        },
+        "negatif": {
+          "precision": 0.7678,
+          "recall": 0.888,
+          "f1": 0.8235,
+          "support": 2625
+        }
+      }
+    }
+  ],
+  "comparison_to_v1": {
+    "delta_cv_vs_v1_reported": 0.003,
+    "delta_oof_vs_v1_recomputed": 0.0033,
+    "delta_neutral_f1_vs_v1": 0.0528
+  },
+  "v1_reference": {
+    "params": {
+      "tfidf__ngram_range": [
+        1,
+        2
+      ],
+      "tfidf__min_df": 5,
+      "tfidf__max_features": 5000,
+      "clf__C": 0.1,
+      "clf__class_weight": "balanced"
+    },
+    "reported_cv_macro_f1": 0.6001,
+    "recomputed_fold_mean_macro_f1": 0.6001,
+    "recomputed_fold_std": 0.0129,
+    "oof_macro_f1": 0.5999,
+    "oof_accuracy": 0.7766,
+    "oof_per_class": {
+      "positif": {
+        "precision": 0.8807,
+        "recall": 0.7721,
+        "f1": 0.8228,
+        "support": 1922
+      },
+      "netral": {
+        "precision": 0.1949,
+        "recall": 0.1268,
+        "f1": 0.1536,
+        "support": 418
+      },
+      "negatif": {
+        "precision": 0.7709,
+        "recall": 0.8834,
+        "f1": 0.8234,
+        "support": 2625
+      }
+    },
+    "grouped_cv_macro_f1": 0.5904,
+    "grouped_cv_per_class": {
+      "positif": {
+        "precision": 0.887,
+        "recall": 0.7716,
+        "f1": 0.8253,
+        "support": 1922
+      },
+      "netral": {
+        "precision": 0.16,
+        "recall": 0.1053,
+        "f1": 0.127,
+        "support": 418
+      },
+      "negatif": {
+        "precision": 0.7657,
+        "recall": 0.8804,
+        "f1": 0.8191,
+        "support": 2625
+      }
+    }
+  },
+  "status": "cv_only_pending_new_test_set",
+  "test_metrics": null,
+  "test_set_used": false,
+  "test_set_note": "Data uji v1 (1.242 baris) tidak dievaluasi ulang. Model v2 belum memiliki skor data uji resmi; skor tersebut hanya sah bila diukur pada test set baru yang disegel setelah perbaikan label.",
+  "limitations": [
+    "Label masih berasal dari rating, bukan verifikasi manual isi teks.",
+    "Cohen's kappa tidak dapat dihitung karena tidak ada label manual.",
+    "Kelas netral tetap lemah; rating 3 sering berisi keluhan sehingga definisinya kabur.",
+    "Teks duplikat masih ada; grouped CV dilaporkan untuk mengukur dampaknya.",
+    "Ulasan sarkastik, campuran, dan sangat pendek tetap sulit.",
+    "Model hanya dilatih pada ulasan Access by KAI dalam rentang data terkumpul.",
+    "Belum ada skor data uji resmi untuk v2; angka CV tidak boleh disebut skor uji."
+  ],
+  "files": {
+    "model": "models/sentiment_v2.joblib",
+    "results": "artifacts/metrics/v2_cv_results.json",
+    "oof_predictions": "artifacts/metrics/v2_oof_predictions.csv"
+  }
+}

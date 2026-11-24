@@ -1,0 +1,29 @@
+{
+  "generated_at": "2026-11-08T10:37:53+07:00",
+  "review_rows": 37,
+  "changed_rows": 25,
+  "unchanged_rows": 12,
+  "review_label_distribution_initial": {
+    "netral": 37
+  },
+  "review_label_distribution_final": {
+    "negatif": 24,
+    "netral": 12,
+    "positif": 1
+  },
+  "transitions": {
+    "netral -> negatif": 24,
+    "netral -> netral": 12,
+    "netral -> positif": 1
+  },
+  "final_305_label_distribution": {
+    "positif": 3,
+    "netral": 12,
+    "negatif": 290
+  },
+  "notes": [
+    "Label awal 305 teks tetap tersimpan di neutral_relabel_labels.csv.",
+    "Hasil review menggantikan label 37 teks yang sebelumnya netral.",
+    "Kelas netral final hanya berisi teks yang lolos aturan ketat."
+  ]
+}

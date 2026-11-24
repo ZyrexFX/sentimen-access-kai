@@ -1,0 +1,28 @@
+{
+  "generated_at": "2026-11-08T10:02:39+07:00",
+  "source": "data/processed/reviews_labeled.csv",
+  "split": "train only",
+  "test_rows_ignored": 1242,
+  "train_rows": 4965,
+  "neutral_rows_train": 418,
+  "neutral_unique_texts": 416,
+  "pilot_texts_excluded": 300,
+  "neutral_rows_covered_by_pilot": 112,
+  "neutral_unique_covered_by_pilot": 111,
+  "sample_size": 305,
+  "seed": 42,
+  "stratum_distribution": {
+    "netral_kandidat_tanpa_petunjuk": 151,
+    "netral_kandidat_negatif": 105,
+    "netral_kandidat_positif": 30,
+    "netral_kandidat_campuran": 19
+  },
+  "notes": [
+    "Hanya split latih; test set resmi 1.242 baris tidak dipakai.",
+    "Kandidat netral = baris berlabel netral (rating 3) pada split latih.",
+    "Satu teks hanya muncul sekali (deduplikasi content_clean).",
+    "Teks pilot 300 dikeluarkan karena sudah punya label berbasis teks.",
+    "Rating dan label lama dikosongkan di berkas pelabelan; kunci audit terpisah.",
+    "Label harus ditentukan dari isi teks, bukan rating."
+  ]
+}

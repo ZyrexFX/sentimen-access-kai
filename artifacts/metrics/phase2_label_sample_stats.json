@@ -1,0 +1,49 @@
+{
+  "generated_at": "2026-11-02T11:40:51.264188+07:00",
+  "pool_after_cleaning": 6207,
+  "sample_size": 2000,
+  "sample_distribution_suggested": {
+    "positif": {
+      "count": 774,
+      "percent": 38.7
+    },
+    "netral": {
+      "count": 169,
+      "percent": 8.45
+    },
+    "negatif": {
+      "count": 1057,
+      "percent": 52.85
+    }
+  },
+  "pool_distribution_suggested": {
+    "positif": {
+      "count": 2403,
+      "percent": 38.71
+    },
+    "netral": {
+      "count": 523,
+      "percent": 8.43
+    },
+    "negatif": {
+      "count": 3281,
+      "percent": 52.86
+    }
+  },
+  "reliability_size": 300,
+  "reliability_distribution_suggested": {
+    "positif": {
+      "count": 116,
+      "percent": 38.67
+    },
+    "netral": {
+      "count": 25,
+      "percent": 8.33
+    },
+    "negatif": {
+      "count": 159,
+      "percent": 53.0
+    }
+  },
+  "note": "Distribusi ini berasal dari SARAN rating, bukan label manual final."
+}

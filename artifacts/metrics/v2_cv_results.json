@@ -1,0 +1,1054 @@
+{
+  "experiment": "sentiment_v2",
+  "created_at": "2026-11-06T16:48:44+07:00",
+  "protocol": {
+    "train_rows": 4965,
+    "ignored_test_rows": 1242,
+    "test_set_used": false,
+    "selection_metric": "macro-F1",
+    "cv": "StratifiedKFold(5, shuffle=True, random_state=42)",
+    "grouped_cv": "StratifiedGroupKFold(5, shuffle=True, random_state=42)",
+    "group_key": "content_clean yang dinormalisasi (deteksi duplikat)",
+    "duplicate_rows_in_train": 370,
+    "label_source": "rating_fallback"
+  },
+  "selected_model": {
+    "name": "logistic_regression_word",
+    "params": {
+      "clf__C": 1.0,
+      "clf__class_weight": "balanced",
+      "tfidf__max_features": 10000,
+      "tfidf__min_df": 2
+    },
+    "cv_macro_f1": 0.6031,
+    "cv_std": 0.0168,
+    "oof_macro_f1": 0.6032,
+    "oof_accuracy": 0.7355,
+    "oof_per_class": {
+      "positif": {
+        "precision": 0.8709,
+        "recall": 0.7721,
+        "f1": 0.8185,
+        "support": 1922
+      },
+      "netral": {
+        "precision": 0.1708,
+        "recall": 0.2608,
+        "f1": 0.2064,
+        "support": 418
+      },
+      "negatif": {
+        "precision": 0.785,
+        "recall": 0.7844,
+        "f1": 0.7847,
+        "support": 2625
+      }
+    },
+    "oof_confusion_matrix": {
+      "labels": [
+        "positif",
+        "netral",
+        "negatif"
+      ],
+      "matrix": [
+        [
+          1484,
+          129,
+          309
+        ],
+        [
+          54,
+          109,
+          255
+        ],
+        [
+          166,
+          400,
+          2059
+        ]
+      ]
+    },
+    "grouped_cv_macro_f1": 0.6003,
+    "grouped_cv_per_class": {
+      "positif": {
+        "precision": 0.876,
+        "recall": 0.7752,
+        "f1": 0.8225,
+        "support": 1922
+      },
+      "netral": {
+        "precision": 0.1636,
+        "recall": 0.2536,
+        "f1": 0.1989,
+        "support": 418
+      },
+      "negatif": {
+        "precision": 0.781,
+        "recall": 0.7783,
+        "f1": 0.7796,
+        "support": 2625
+      }
+    },
+    "grouped_cv_accuracy": 0.7329
+  },
+  "v1_reference": {
+    "params": {
+      "tfidf__ngram_range": [
+        1,
+        2
+      ],
+      "tfidf__min_df": 5,
+      "tfidf__max_features": 5000,
+      "clf__C": 0.1,
+      "clf__class_weight": "balanced"
+    },
+    "reported_cv_macro_f1": 0.6001,
+    "recomputed_fold_mean_macro_f1": 0.6001,
+    "recomputed_fold_std": 0.0129,
+    "oof_macro_f1": 0.5999,
+    "oof_accuracy": 0.7766,
+    "oof_per_class": {
+      "positif": {
+        "precision": 0.8807,
+        "recall": 0.7721,
+        "f1": 0.8228,
+        "support": 1922
+      },
+      "netral": {
+        "precision": 0.1949,
+        "recall": 0.1268,
+        "f1": 0.1536,
+        "support": 418
+      },
+      "negatif": {
+        "precision": 0.7709,
+        "recall": 0.8834,
+        "f1": 0.8234,
+        "support": 2625
+      }
+    },
+    "grouped_cv_macro_f1": 0.5904,
+    "grouped_cv_per_class": {
+      "positif": {
+        "precision": 0.887,
+        "recall": 0.7716,
+        "f1": 0.8253,
+        "support": 1922
+      },
+      "netral": {
+        "precision": 0.16,
+        "recall": 0.1053,
+        "f1": 0.127,
+        "support": 418
+      },
+      "negatif": {
+        "precision": 0.7657,
+        "recall": 0.8804,
+        "f1": 0.8191,
+        "support": 2625
+      }
+    }
+  },
+  "comparison": {
+    "delta_cv_vs_v1_reported": 0.003,
+    "delta_oof_vs_v1_recomputed": 0.0033,
+    "delta_neutral_f1_vs_v1": 0.0528
+  },
+  "candidates": [
+    {
+      "model": "logistic_regression_word",
+      "best_params": {
+        "clf__C": 1.0,
+        "clf__class_weight": "balanced",
+        "tfidf__max_features": 10000,
+        "tfidf__min_df": 2
+      },
+      "best_cv_macro_f1": 0.6031,
+      "best_cv_std": 0.0168,
+      "n_candidates": 24,
+      "fit_seconds": 29.98,
+      "top_10": [
+        {
+          "rank": 1,
+          "mean_test_score": 0.6031,
+          "std_test_score": 0.0168,
+          "params": {
+            "clf__C": 1.0,
+            "clf__class_weight": "balanced",
+            "tfidf__max_features": 10000,
+            "tfidf__min_df": 2
+          }
+        },
+        {
+          "rank": 1,
+          "mean_test_score": 0.6031,
+          "std_test_score": 0.0168,
+          "params": {
+            "clf__C": 1.0,
+            "clf__class_weight": "balanced",
+            "tfidf__max_features": 20000,
+            "tfidf__min_df": 2
+          }
+        },
+        {
+          "rank": 3,
+          "mean_test_score": 0.6019,
+          "std_test_score": 0.0163,
+          "params": {
+            "clf__C": 0.5,
+            "clf__class_weight": "balanced",
+            "tfidf__max_features": 10000,
+            "tfidf__min_df": 2
+          }
+        },
+        {
+          "rank": 3,
+          "mean_test_score": 0.6019,
+          "std_test_score": 0.0163,
+          "params": {
+            "clf__C": 0.5,
+            "clf__class_weight": "balanced",
+            "tfidf__max_features": 20000,
+            "tfidf__min_df": 2
+          }
+        },
+        {
+          "rank": 5,
+          "mean_test_score": 0.6014,
+          "std_test_score": 0.0156,
+          "params": {
+            "clf__C": 1.0,
+            "clf__class_weight": {
+              "negatif": 1.0,
+              "positif": 1.0,
+              "netral": 10.0
+            },
+            "tfidf__max_features": 20000,
+            "tfidf__min_df": 2
+          }
+        },
+        {
+          "rank": 5,
+          "mean_test_score": 0.6014,
+          "std_test_score": 0.0156,
+          "params": {
+            "clf__C": 1.0,
+            "clf__class_weight": {
+              "negatif": 1.0,
+              "positif": 1.0,
+              "netral": 10.0
+            },
+            "tfidf__max_features": 10000,
+            "tfidf__min_df": 2
+          }
+        },
+        {
+          "rank": 7,
+          "mean_test_score": 0.5992,
+          "std_test_score": 0.0162,
+          "params": {
+            "clf__C": 2.0,
+            "clf__class_weight": {
+              "negatif": 1.0,
+              "positif": 1.0,
+              "netral": 10.0
+            },
+            "tfidf__max_features": 10000,
+            "tfidf__min_df": 2
+          }
+        },
+        {
+          "rank": 7,
+          "mean_test_score": 0.5992,
+          "std_test_score": 0.0162,
+          "params": {
+            "clf__C": 2.0,
+            "clf__class_weight": {
+              "negatif": 1.0,
+              "positif": 1.0,
+              "netral": 10.0
+            },
+            "tfidf__max_features": 20000,
+            "tfidf__min_df": 2
+          }
+        },
+        {
+          "rank": 9,
+          "mean_test_score": 0.5986,
+          "std_test_score": 0.0179,
+          "params": {
+            "clf__C": 0.5,
+            "clf__class_weight": "balanced",
+            "tfidf__max_features": 10000,
+            "tfidf__min_df": 3
+          }
+        },
+        {
+          "rank": 9,
+          "mean_test_score": 0.5986,
+          "std_test_score": 0.0179,
+          "params": {
+            "clf__C": 0.5,
+            "clf__class_weight": "balanced",
+            "tfidf__max_features": 20000,
+            "tfidf__min_df": 3
+          }
+        }
+      ],
+      "oof_macro_f1": 0.6032,
+      "oof_accuracy": 0.7355,
+      "oof_per_class": {
+        "positif": {
+          "precision": 0.8709,
+          "recall": 0.7721,
+          "f1": 0.8185,
+          "support": 1922
+        },
+        "netral": {
+          "precision": 0.1708,
+          "recall": 0.2608,
+          "f1": 0.2064,
+          "support": 418
+        },
+        "negatif": {
+          "precision": 0.785,
+          "recall": 0.7844,
+          "f1": 0.7847,
+          "support": 2625
+        }
+      },
+      "oof_confusion_matrix": {
+        "labels": [
+          "positif",
+          "netral",
+          "negatif"
+        ],
+        "matrix": [
+          [
+            1484,
+            129,
+            309
+          ],
+          [
+            54,
+            109,
+            255
+          ],
+          [
+            166,
+            400,
+            2059
+          ]
+        ]
+      },
+      "oof_neutral_predicted": 638
+    },
+    {
+      "model": "logistic_regression_word_char",
+      "best_params": {
+        "clf__C": 0.5,
+        "clf__class_weight": "balanced",
+        "features__char__max_features": 30000
+      },
+      "best_cv_macro_f1": 0.603,
+      "best_cv_std": 0.0122,
+      "n_candidates": 4,
+      "fit_seconds": 14.26,
+      "top_10": [
+        {
+          "rank": 1,
+          "mean_test_score": 0.603,
+          "std_test_score": 0.0122,
+          "params": {
+            "clf__C": 0.5,
+            "clf__class_weight": "balanced",
+            "features__char__max_features": 30000
+          }
+        },
+        {
+          "rank": 1,
+          "mean_test_score": 0.603,
+          "std_test_score": 0.0122,
+          "params": {
+            "clf__C": 0.5,
+            "clf__class_weight": "balanced",
+            "features__char__max_features": 50000
+          }
+        },
+        {
+          "rank": 3,
+          "mean_test_score": 0.6012,
+          "std_test_score": 0.0125,
+          "params": {
+            "clf__C": 1.0,
+            "clf__class_weight": "balanced",
+            "features__char__max_features": 30000
+          }
+        },
+        {
+          "rank": 3,
+          "mean_test_score": 0.6012,
+          "std_test_score": 0.0125,
+          "params": {
+            "clf__C": 1.0,
+            "clf__class_weight": "balanced",
+            "features__char__max_features": 50000
+          }
+        }
+      ],
+      "oof_macro_f1": 0.6031,
+      "oof_accuracy": 0.7331,
+      "oof_per_class": {
+        "positif": {
+          "precision": 0.8836,
+          "recall": 0.7742,
+          "f1": 0.8253,
+          "support": 1922
+        },
+        "netral": {
+          "precision": 0.16,
+          "recall": 0.2679,
+          "f1": 0.2004,
+          "support": 418
+        },
+        "negatif": {
+          "precision": 0.7904,
+          "recall": 0.7771,
+          "f1": 0.7837,
+          "support": 2625
+        }
+      },
+      "oof_confusion_matrix": {
+        "labels": [
+          "positif",
+          "netral",
+          "negatif"
+        ],
+        "matrix": [
+          [
+            1488,
+            150,
+            284
+          ],
+          [
+            49,
+            112,
+            257
+          ],
+          [
+            147,
+            438,
+            2040
+          ]
+        ]
+      },
+      "oof_neutral_predicted": 700
+    },
+    {
+      "model": "linear_svc_word",
+      "best_params": {
+        "clf__C": 0.1,
+        "clf__class_weight": "balanced",
+        "tfidf__max_features": 10000,
+        "tfidf__min_df": 5
+      },
+      "best_cv_macro_f1": 0.6026,
+      "best_cv_std": 0.0133,
+      "n_candidates": 6,
+      "fit_seconds": 2.63,
+      "top_10": [
+        {
+          "rank": 1,
+          "mean_test_score": 0.6026,
+          "std_test_score": 0.0133,
+          "params": {
+            "clf__C": 0.1,
+            "clf__class_weight": "balanced",
+            "tfidf__max_features": 10000,
+            "tfidf__min_df": 5
+          }
+        },
+        {
+          "rank": 2,
+          "mean_test_score": 0.602,
+          "std_test_score": 0.0172,
+          "params": {
+            "clf__C": 0.3,
+            "clf__class_weight": "balanced",
+            "tfidf__max_features": 10000,
+            "tfidf__min_df": 2
+          }
+        },
+        {
+          "rank": 3,
+          "mean_test_score": 0.5946,
+          "std_test_score": 0.0184,
+          "params": {
+            "clf__C": 0.3,
+            "clf__class_weight": "balanced",
+            "tfidf__max_features": 10000,
+            "tfidf__min_df": 5
+          }
+        },
+        {
+          "rank": 4,
+          "mean_test_score": 0.5879,
+          "std_test_score": 0.0096,
+          "params": {
+            "clf__C": 0.1,
+            "clf__class_weight": "balanced",
+            "tfidf__max_features": 10000,
+            "tfidf__min_df": 2
+          }
+        },
+        {
+          "rank": 5,
+          "mean_test_score": 0.5866,
+          "std_test_score": 0.019,
+          "params": {
+            "clf__C": 1.0,
+            "clf__class_weight": "balanced",
+            "tfidf__max_features": 10000,
+            "tfidf__min_df": 5
+          }
+        },
+        {
+          "rank": 6,
+          "mean_test_score": 0.586,
+          "std_test_score": 0.0161,
+          "params": {
+            "clf__C": 1.0,
+            "clf__class_weight": "balanced",
+            "tfidf__max_features": 10000,
+            "tfidf__min_df": 2
+          }
+        }
+      ],
+      "oof_macro_f1": 0.6024,
+      "oof_accuracy": 0.7799,
+      "oof_per_class": {
+        "positif": {
+          "precision": 0.8842,
+          "recall": 0.7747,
+          "f1": 0.8258,
+          "support": 1922
+        },
+        "netral": {
+          "precision": 0.2,
+          "recall": 0.1268,
+          "f1": 0.1552,
+          "support": 418
+        },
+        "negatif": {
+          "precision": 0.7725,
+          "recall": 0.8876,
+          "f1": 0.8261,
+          "support": 2625
+        }
+      },
+      "oof_confusion_matrix": {
+        "labels": [
+          "positif",
+          "netral",
+          "negatif"
+        ],
+        "matrix": [
+          [
+            1489,
+            62,
+            371
+          ],
+          [
+            50,
+            53,
+            315
+          ],
+          [
+            145,
+            150,
+            2330
+          ]
+        ]
+      },
+      "oof_neutral_predicted": 265,
+      "calibration_seconds": 0.41
+    },
+    {
+      "model": "complement_nb_word",
+      "best_params": {
+        "clf__alpha": 0.1,
+        "tfidf__max_features": 10000,
+        "tfidf__min_df": 2
+      },
+      "best_cv_macro_f1": 0.5827,
+      "best_cv_std": 0.0111,
+      "n_candidates": 3,
+      "fit_seconds": 1.31,
+      "top_10": [
+        {
+          "rank": 1,
+          "mean_test_score": 0.5827,
+          "std_test_score": 0.0111,
+          "params": {
+            "clf__alpha": 0.1,
+            "tfidf__max_features": 10000,
+            "tfidf__min_df": 2
+          }
+        },
+        {
+          "rank": 2,
+          "mean_test_score": 0.5761,
+          "std_test_score": 0.0123,
+          "params": {
+            "clf__alpha": 0.3,
+            "tfidf__max_features": 10000,
+            "tfidf__min_df": 2
+          }
+        },
+        {
+          "rank": 3,
+          "mean_test_score": 0.5717,
+          "std_test_score": 0.0123,
+          "params": {
+            "clf__alpha": 1.0,
+            "tfidf__max_features": 10000,
+            "tfidf__min_df": 2
+          }
+        }
+      ],
+      "oof_macro_f1": 0.5826,
+      "oof_accuracy": 0.7793,
+      "oof_per_class": {
+        "positif": {
+          "precision": 0.8582,
+          "recall": 0.7841,
+          "f1": 0.8195,
+          "support": 1922
+        },
+        "netral": {
+          "precision": 0.1792,
+          "recall": 0.0742,
+          "f1": 0.1049,
+          "support": 418
+        },
+        "negatif": {
+          "precision": 0.7678,
+          "recall": 0.888,
+          "f1": 0.8235,
+          "support": 2625
+        }
+      },
+      "oof_confusion_matrix": {
+        "labels": [
+          "positif",
+          "netral",
+          "negatif"
+        ],
+        "matrix": [
+          [
+            1507,
+            42,
+            373
+          ],
+          [
+            55,
+            31,
+            332
+          ],
+          [
+            194,
+            100,
+            2331
+          ]
+        ]
+      },
+      "oof_neutral_predicted": 173
+    }
+  ],
+  "top_features": {
+    "negatif": {
+      "top_positive": [
+        {
+          "feature": "jelek",
+          "weight": 2.2269
+        },
+        {
+          "feature": "buruk",
+          "weight": 2.1484
+        },
+        {
+          "feature": "tidak_jelas",
+          "weight": 2.0943
+        },
+        {
+          "feature": "kecewa",
+          "weight": 1.9121
+        },
+        {
+          "feature": "sulit",
+          "weight": 1.8705
+        },
+        {
+          "feature": "parah",
+          "weight": 1.8595
+        },
+        {
+          "feature": "aneh",
+          "weight": 1.8464
+        },
+        {
+          "feature": "sistem",
+          "weight": 1.5544
+        },
+        {
+          "feature": "jam",
+          "weight": 1.5385
+        },
+        {
+          "feature": "tidak_bisa",
+          "weight": 1.4398
+        },
+        {
+          "feature": "tidak_ada",
+          "weight": 1.3833
+        },
+        {
+          "feature": "payah",
+          "weight": 1.3792
+        },
+        {
+          "feature": "sampah",
+          "weight": 1.3757
+        },
+        {
+          "feature": "bikin",
+          "weight": 1.2236
+        },
+        {
+          "feature": "suruh",
+          "weight": 1.1584
+        }
+      ],
+      "top_negative": [
+        {
+          "feature": "mudah",
+          "weight": -2.8323
+        },
+        {
+          "feature": "bantu",
+          "weight": -2.2098
+        },
+        {
+          "feature": "cepat",
+          "weight": -1.7567
+        },
+        {
+          "feature": "bagus",
+          "weight": -1.7459
+        },
+        {
+          "feature": "nyaman",
+          "weight": -1.6198
+        },
+        {
+          "feature": "kasih",
+          "weight": -1.3971
+        },
+        {
+          "feature": "refresh",
+          "weight": -1.304
+        },
+        {
+          "feature": "lancar",
+          "weight": -1.2992
+        },
+        {
+          "feature": "min",
+          "weight": -1.2573
+        },
+        {
+          "feature": "mantap",
+          "weight": -1.1692
+        },
+        {
+          "feature": "manfaat",
+          "weight": -1.1493
+        },
+        {
+          "feature": "keren",
+          "weight": -1.1108
+        },
+        {
+          "feature": "metode bayar",
+          "weight": -1.0796
+        },
+        {
+          "feature": "transportasi",
+          "weight": -0.9585
+        },
+        {
+          "feature": "susah klik",
+          "weight": -0.9468
+        }
+      ]
+    },
+    "netral": {
+      "top_positive": [
+        {
+          "feature": "mudah bantu",
+          "weight": 1.9095
+        },
+        {
+          "feature": "jaring",
+          "weight": 1.8072
+        },
+        {
+          "feature": "refresh",
+          "weight": 1.7921
+        },
+        {
+          "feature": "tidak_compatible",
+          "weight": 1.6826
+        },
+        {
+          "feature": "maaf",
+          "weight": 1.6636
+        },
+        {
+          "feature": "tolong",
+          "weight": 1.6623
+        },
+        {
+          "feature": "heran",
+          "weight": 1.6368
+        },
+        {
+          "feature": "banyak update",
+          "weight": 1.5296
+        },
+        {
+          "feature": "makan",
+          "weight": 1.4879
+        },
+        {
+          "feature": "susah beli",
+          "weight": 1.4447
+        },
+        {
+          "feature": "pro",
+          "weight": 1.352
+        },
+        {
+          "feature": "close",
+          "weight": 1.3469
+        },
+        {
+          "feature": "henti",
+          "weight": 1.3453
+        },
+        {
+          "feature": "loading",
+          "weight": 1.3168
+        },
+        {
+          "feature": "bagus aplikasi",
+          "weight": 1.308
+        }
+      ],
+      "top_negative": [
+        {
+          "feature": "mudah",
+          "weight": -1.7392
+        },
+        {
+          "feature": "tambah",
+          "weight": -1.4569
+        },
+        {
+          "feature": "layan",
+          "weight": -1.4522
+        },
+        {
+          "feature": "buruk",
+          "weight": -1.2436
+        },
+        {
+          "feature": "kai",
+          "weight": -1.1916
+        },
+        {
+          "feature": "maintenance",
+          "weight": -1.1166
+        },
+        {
+          "feature": "minggu",
+          "weight": -1.0975
+        },
+        {
+          "feature": "bantu",
+          "weight": -1.0907
+        },
+        {
+          "feature": "payah",
+          "weight": -0.9988
+        },
+        {
+          "feature": "keren",
+          "weight": -0.9846
+        },
+        {
+          "feature": "ovo",
+          "weight": -0.984
+        },
+        {
+          "feature": "mantap",
+          "weight": -0.9698
+        },
+        {
+          "feature": "parah",
+          "weight": -0.9419
+        },
+        {
+          "feature": "kecewa",
+          "weight": -0.8935
+        },
+        {
+          "feature": "info",
+          "weight": -0.8831
+        }
+      ]
+    },
+    "positif": {
+      "top_positive": [
+        {
+          "feature": "mudah",
+          "weight": 4.5715
+        },
+        {
+          "feature": "bantu",
+          "weight": 3.3005
+        },
+        {
+          "feature": "bagus",
+          "weight": 2.2942
+        },
+        {
+          "feature": "nyaman",
+          "weight": 2.1813
+        },
+        {
+          "feature": "layan",
+          "weight": 2.1622
+        },
+        {
+          "feature": "mantap",
+          "weight": 2.139
+        },
+        {
+          "feature": "cepat",
+          "weight": 2.1232
+        },
+        {
+          "feature": "keren",
+          "weight": 2.0955
+        },
+        {
+          "feature": "kai",
+          "weight": 1.8471
+        },
+        {
+          "feature": "tambah",
+          "weight": 1.7158
+        },
+        {
+          "feature": "praktis",
+          "weight": 1.6591
+        },
+        {
+          "feature": "terimakasih",
+          "weight": 1.5896
+        },
+        {
+          "feature": "moga",
+          "weight": 1.4851
+        },
+        {
+          "feature": "oke",
+          "weight": 1.4352
+        },
+        {
+          "feature": "muas",
+          "weight": 1.3926
+        }
+      ],
+      "top_negative": [
+        {
+          "feature": "tidak_bisa",
+          "weight": -2.1346
+        },
+        {
+          "feature": "jelek",
+          "weight": -1.7293
+        },
+        {
+          "feature": "mudah bantu",
+          "weight": -1.6729
+        },
+        {
+          "feature": "lambat",
+          "weight": -1.6601
+        },
+        {
+          "feature": "tidak_ada",
+          "weight": -1.6561
+        },
+        {
+          "feature": "data",
+          "weight": -1.5194
+        },
+        {
+          "feature": "aneh",
+          "weight": -1.4761
+        },
+        {
+          "feature": "bug",
+          "weight": -1.4387
+        },
+        {
+          "feature": "error",
+          "weight": -1.4281
+        },
+        {
+          "feature": "tidak_jelas",
+          "weight": -1.4232
+        },
+        {
+          "feature": "tolong",
+          "weight": -1.4107
+        },
+        {
+          "feature": "loading",
+          "weight": -1.4085
+        },
+        {
+          "feature": "susah",
+          "weight": -1.4006
+        },
+        {
+          "feature": "update",
+          "weight": -1.3415
+        },
+        {
+          "feature": "mulu",
+          "weight": -1.3115
+        }
+      ]
+    }
+  },
+  "notes": [
+    "Data uji resmi tidak dipakai; angka di sini adalah CV/OOF pada data latih.",
+    "Label tetap berasal dari rating, sehingga plafon kualitas masih ditentukan label.",
+    "Grouped CV memberi gambaran performa bila teks duplikat tidak tersebar antar-fold.",
+    "Model v2 belum diaktifkan di .env; v1 tetap menjadi model produksi sampai disetujui."
+  ]
+}

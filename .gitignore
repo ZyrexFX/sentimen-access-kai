@@ -1,0 +1,66 @@
+# --- Rahasia dan konfigurasi lokal ---
+.env
+.env.local
+frontend/.env
+frontend/.env.local
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# --- Node / front-end ---
+node_modules/
+dist/
+.vite/
+
+# --- Data besar dan hasil antara ---
+# Data mentah, interim, processed, dan model biner tidak di-push ke GitHub.
+# Simpan cadangan lokal; struktur folder tetap dilacak lewat .gitkeep.
+data/raw/*
+!data/raw/.gitkeep
+!data/raw/COLLECTION_INFO.md
+data/interim/*
+!data/interim/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/labeling/to_label.csv
+data/labeling/labels.csv
+data/labeling/reliability_sample.csv
+data/splits/split_ids.csv
+# Model final v1 ikut di-commit agar demo publik bisa memuat model.
+models/*.joblib
+!models/sentiment_v1.joblib
+models/*.pkl
+
+# --- Output sementara ---
+output/
+*.log
+# Log instalasi dan koleksi disimpan sebagai bukti eksekusi.
+!reports/phase_*.log
+
+# --- MySQL lokal Fase 5 ---
+# Datadir instance lokal berisi data biner dan tidak di-commit.
+# Catatan: nama folder sengaja tidak diawali titik; MySQL 8.0.36 di Windows
+# gagal restart bila datadir berada di folder berawalan titik.
+mysql-data/
+.mysql-local.ini
+
+# --- Sistem operasi dan editor ---
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+.vercel/
+# Vercel CLI menambahkan .env*; jangan sampai contoh konfigurasi ikut terabaikan.
+.env
+.env.local
+.env.*.local
+!**/.env.example

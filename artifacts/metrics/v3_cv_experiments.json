@@ -1,0 +1,249 @@
+{
+  "generated_at": "2026-11-08T09:48:05+07:00",
+  "protocol": {
+    "data": "split latih saja",
+    "rows": 4965,
+    "test_set_used": false,
+    "test_rows_ignored": 1242,
+    "folds": 5,
+    "random_state": 42,
+    "primary_metric": "macro-F1"
+  },
+  "label_distribution": {
+    "negatif": 2625,
+    "positif": 1922,
+    "netral": 418
+  },
+  "results": {
+    "v1_linear_svc_argmax": {
+      "n": 4965,
+      "accuracy": 0.7766,
+      "macro_f1": 0.5999,
+      "per_class_f1": {
+        "positif": 0.8228,
+        "netral": 0.1536,
+        "negatif": 0.8234
+      },
+      "per_class": {
+        "positif": {
+          "precision": 0.8807,
+          "recall": 0.7721,
+          "f1": 0.8228,
+          "support": 1922
+        },
+        "netral": {
+          "precision": 0.1949,
+          "recall": 0.1268,
+          "f1": 0.1536,
+          "support": 418
+        },
+        "negatif": {
+          "precision": 0.7709,
+          "recall": 0.8834,
+          "f1": 0.8234,
+          "support": 2625
+        }
+      }
+    },
+    "v2_logreg_argmax": {
+      "n": 4965,
+      "accuracy": 0.7355,
+      "macro_f1": 0.6032,
+      "per_class_f1": {
+        "positif": 0.8185,
+        "netral": 0.2064,
+        "negatif": 0.7847
+      },
+      "per_class": {
+        "positif": {
+          "precision": 0.8709,
+          "recall": 0.7721,
+          "f1": 0.8185,
+          "support": 1922
+        },
+        "netral": {
+          "precision": 0.1708,
+          "recall": 0.2608,
+          "f1": 0.2064,
+          "support": 418
+        },
+        "negatif": {
+          "precision": 0.785,
+          "recall": 0.7844,
+          "f1": 0.7847,
+          "support": 2625
+        }
+      }
+    },
+    "v3_logreg_word_char_argmax": {
+      "n": 4965,
+      "accuracy": 0.7408,
+      "macro_f1": 0.6015,
+      "per_class_f1": {
+        "positif": 0.8255,
+        "netral": 0.1902,
+        "negatif": 0.7888
+      },
+      "per_class": {
+        "positif": {
+          "precision": 0.8748,
+          "recall": 0.7815,
+          "f1": 0.8255,
+          "support": 1922
+        },
+        "netral": {
+          "precision": 0.1611,
+          "recall": 0.2321,
+          "f1": 0.1902,
+          "support": 418
+        },
+        "negatif": {
+          "precision": 0.7857,
+          "recall": 0.792,
+          "f1": 0.7888,
+          "support": 2625
+        }
+      }
+    },
+    "two_stage_argmax": {
+      "n": 4965,
+      "accuracy": 0.7035,
+      "macro_f1": 0.5918,
+      "per_class_f1": {
+        "positif": 0.8212,
+        "netral": 0.2074,
+        "negatif": 0.7469
+      },
+      "per_class": {
+        "positif": {
+          "precision": 0.8851,
+          "recall": 0.7659,
+          "f1": 0.8212,
+          "support": 1922
+        },
+        "netral": {
+          "precision": 0.1533,
+          "recall": 0.3206,
+          "f1": 0.2074,
+          "support": 418
+        },
+        "negatif": {
+          "precision": 0.7772,
+          "recall": 0.7189,
+          "f1": 0.7469,
+          "support": 2625
+        }
+      }
+    },
+    "v2_logreg_threshold_oof_optimistic": {
+      "n": 4965,
+      "accuracy": 0.7349,
+      "macro_f1": 0.6056,
+      "per_class_f1": {
+        "positif": 0.819,
+        "netral": 0.2112,
+        "negatif": 0.7867
+      },
+      "per_class": {
+        "positif": {
+          "precision": 0.9076,
+          "recall": 0.7461,
+          "f1": 0.819,
+          "support": 1922
+        },
+        "netral": {
+          "precision": 0.1714,
+          "recall": 0.2751,
+          "f1": 0.2112,
+          "support": 418
+        },
+        "negatif": {
+          "precision": 0.7738,
+          "recall": 0.8,
+          "f1": 0.7867,
+          "support": 2625
+        }
+      },
+      "weights": {
+        "positif": 1.0,
+        "netral": 1.2000000000000002,
+        "negatif": 1.2
+      },
+      "note": "Ambang dipilih pada OOF yang sama; angka ini optimistis."
+    },
+    "two_stage_threshold_oof_optimistic": {
+      "n": 4965,
+      "accuracy": 0.7285,
+      "macro_f1": 0.5993,
+      "per_class_f1": {
+        "positif": 0.8233,
+        "netral": 0.2015,
+        "negatif": 0.7732
+      },
+      "per_class": {
+        "positif": {
+          "precision": 0.8818,
+          "recall": 0.7721,
+          "f1": 0.8233,
+          "support": 1922
+        },
+        "netral": {
+          "precision": 0.1632,
+          "recall": 0.2632,
+          "f1": 0.2015,
+          "support": 418
+        },
+        "negatif": {
+          "precision": 0.7757,
+          "recall": 0.7707,
+          "f1": 0.7732,
+          "support": 2625
+        }
+      },
+      "threshold": 0.54,
+      "note": "Ambang dipilih pada OOF yang sama; angka ini optimistis."
+    },
+    "v2_logreg_threshold_nested": {
+      "macro_f1": {
+        "mean": 0.6032,
+        "std": 0.015,
+        "folds": [
+          0.605,
+          0.6214,
+          0.6131,
+          0.5771,
+          0.5992
+        ]
+      },
+      "accuracy": {
+        "mean": 0.7416,
+        "std": 0.0201,
+        "folds": [
+          0.7422,
+          0.7503,
+          0.7482,
+          0.7039,
+          0.7633
+        ]
+      },
+      "neutral_f1": {
+        "mean": 0.198,
+        "std": 0.0377
+      },
+      "positive_f1": {
+        "mean": 0.8198,
+        "std": 0.0063
+      },
+      "negative_f1": {
+        "mean": 0.7916,
+        "std": 0.0185
+      }
+    }
+  },
+  "notes": [
+    "Tidak ada label baru dan test set resmi tidak dipakai.",
+    "Hasil threshold tuning OOF bersifat optimistis karena ambang dipilih pada data yang sama.",
+    "Nested CV memberi estimasi yang lebih jujur untuk LR + threshold tuning.",
+    "Angka ini bukan skor data uji dan tidak boleh disebut sebagai skor resmi."
+  ]
+}

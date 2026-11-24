@@ -1,0 +1,71 @@
+{
+  "generated_at": "2026-11-06T16:59:22+07:00",
+  "seed": 42,
+  "source": "data/processed/reviews_labeled.csv",
+  "split": "train only",
+  "test_rows_ignored": 1242,
+  "train_rows": 4965,
+  "train_unique_norms": 4706,
+  "conflict_norms_train": 16,
+  "sample_size": 300,
+  "strata": {
+    "kontradiksi_label": {
+      "requested": 16,
+      "selected": 16,
+      "pool_rows": 16,
+      "pool_unique": 16
+    },
+    "negatif_biasa": {
+      "requested": 57,
+      "selected": 57,
+      "pool_rows": 2322,
+      "pool_unique": 2295
+    },
+    "negatif_kontradiktif": {
+      "requested": 35,
+      "selected": 35,
+      "pool_rows": 303,
+      "pool_unique": 303
+    },
+    "positif_biasa": {
+      "requested": 57,
+      "selected": 57,
+      "pool_rows": 1688,
+      "pool_unique": 1477
+    },
+    "positif_kontradiktif": {
+      "requested": 35,
+      "selected": 35,
+      "pool_rows": 234,
+      "pool_unique": 233
+    },
+    "netral": {
+      "requested": 100,
+      "selected": 100,
+      "pool_rows": 418,
+      "pool_unique": 416
+    }
+  },
+  "rating_distribution": {
+    "3": 104,
+    "1": 85,
+    "5": 73,
+    "4": 24,
+    "2": 14
+  },
+  "suggested_distribution": {
+    "netral": 104,
+    "negatif": 99,
+    "positif": 97
+  },
+  "cue_patterns": {
+    "negative": "\\b(?:error|gagal|jelek|parah|kecewa|lambat|bug|susah|ribet|mahal|hang|force|logout|ganggu|tidak bisa|gak bisa|ga bisa|tdk bisa|ketahan|payah|buruk)\\b",
+    "positive": "\\b(?:bagus|mantap|mudah|cepat|puas|senang|membantu|bermanfaat|keren|baik|suka|top|oke)\\b"
+  },
+  "notes": [
+    "Sampel hanya dari split latih; test set resmi tidak dipakai.",
+    "Satu teks hanya muncul sekali (deduplikasi berdasarkan content_clean).",
+    "Rating hanya dipakai untuk audit; mode --blind menyembunyikannya saat pelabelan.",
+    "Teks kontradiktif dan teks dengan label rating ganda diprioritaskan."
+  ]
+}

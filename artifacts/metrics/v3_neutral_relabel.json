@@ -1,0 +1,600 @@
+{
+  "generated_at": "2026-11-08T10:25:25+07:00",
+  "protocol": {
+    "data": "split latih saja; test set resmi tidak dimuat",
+    "train_rows": 4585,
+    "pilot_rows_excluded": 380,
+    "corrected_neutral_rows": 269,
+    "pilot_test_rows": 300,
+    "folds": 5,
+    "random_state": 42,
+    "note": "Uji pilot berbasis teks, bukan test set resmi."
+  },
+  "train_label_distribution": {
+    "negatif": 2783,
+    "positif": 1765,
+    "netral": 37
+  },
+  "pilot_label_distribution": {
+    "negatif": 221,
+    "positif": 51,
+    "netral": 28
+  },
+  "results": {
+    "v1_linear_svc": {
+      "pilot_text_test": {
+        "n": 300,
+        "accuracy": 0.8567,
+        "macro_f1": 0.5675,
+        "weighted_f1": 0.8204,
+        "per_class": {
+          "positif": {
+            "precision": 0.6364,
+            "recall": 0.9608,
+            "f1": 0.7656,
+            "support": 51
+          },
+          "netral": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 28
+          },
+          "negatif": {
+            "precision": 0.9327,
+            "recall": 0.9412,
+            "f1": 0.9369,
+            "support": 221
+          }
+        },
+        "confusion_matrix_rows_true_cols_pred": [
+          [
+            49,
+            0,
+            2
+          ],
+          [
+            15,
+            0,
+            13
+          ],
+          [
+            13,
+            0,
+            208
+          ]
+        ],
+        "confusion_matrix_labels": [
+          "positif",
+          "netral",
+          "negatif"
+        ],
+        "neutral_binary": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support_neutral": 28,
+          "predicted_neutral": 0,
+          "correct_neutral": 0
+        }
+      },
+      "cv_grouped_5fold": {
+        "n": 4585,
+        "accuracy": 0.8709,
+        "macro_f1": 0.576,
+        "weighted_f1": 0.8653,
+        "per_class": {
+          "positif": {
+            "precision": 0.8896,
+            "recall": 0.7717,
+            "f1": 0.8265,
+            "support": 1765
+          },
+          "netral": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 37
+          },
+          "negatif": {
+            "precision": 0.8615,
+            "recall": 0.9454,
+            "f1": 0.9015,
+            "support": 2783
+          }
+        },
+        "confusion_matrix_rows_true_cols_pred": [
+          [
+            1362,
+            0,
+            403
+          ],
+          [
+            17,
+            0,
+            20
+          ],
+          [
+            152,
+            0,
+            2631
+          ]
+        ],
+        "confusion_matrix_labels": [
+          "positif",
+          "netral",
+          "negatif"
+        ],
+        "neutral_binary": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support_neutral": 37,
+          "predicted_neutral": 0,
+          "correct_neutral": 0
+        }
+      },
+      "neutral_pool_oof": {
+        "n": 306,
+        "accuracy": 0.8137,
+        "macro_f1": 0.3409,
+        "weighted_f1": 0.8078,
+        "per_class": {
+          "positif": {
+            "precision": 0.0513,
+            "recall": 1.0,
+            "f1": 0.0976,
+            "support": 2
+          },
+          "netral": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 37
+          },
+          "negatif": {
+            "precision": 0.9251,
+            "recall": 0.9251,
+            "f1": 0.9251,
+            "support": 267
+          }
+        },
+        "confusion_matrix_rows_true_cols_pred": [
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            17,
+            0,
+            20
+          ],
+          [
+            20,
+            0,
+            247
+          ]
+        ],
+        "confusion_matrix_labels": [
+          "positif",
+          "netral",
+          "negatif"
+        ],
+        "neutral_binary": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support_neutral": 37,
+          "predicted_neutral": 0,
+          "correct_neutral": 0
+        },
+        "note": "OOF pada 305 kandidat netral yang dikoreksi; distribusi tidak representatif, hanya untuk melihat deteksi netral."
+      }
+    },
+    "logreg_word": {
+      "pilot_text_test": {
+        "n": 300,
+        "accuracy": 0.8333,
+        "macro_f1": 0.5493,
+        "weighted_f1": 0.8026,
+        "per_class": {
+          "positif": {
+            "precision": 0.5833,
+            "recall": 0.9608,
+            "f1": 0.7259,
+            "support": 51
+          },
+          "netral": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 28
+          },
+          "negatif": {
+            "precision": 0.9349,
+            "recall": 0.9095,
+            "f1": 0.922,
+            "support": 221
+          }
+        },
+        "confusion_matrix_rows_true_cols_pred": [
+          [
+            49,
+            0,
+            2
+          ],
+          [
+            16,
+            0,
+            12
+          ],
+          [
+            19,
+            1,
+            201
+          ]
+        ],
+        "confusion_matrix_labels": [
+          "positif",
+          "netral",
+          "negatif"
+        ],
+        "neutral_binary": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support_neutral": 28,
+          "predicted_neutral": 1,
+          "correct_neutral": 0
+        }
+      },
+      "cv_grouped_5fold": {
+        "n": 4585,
+        "accuracy": 0.8707,
+        "macro_f1": 0.5884,
+        "weighted_f1": 0.8688,
+        "per_class": {
+          "positif": {
+            "precision": 0.8803,
+            "recall": 0.7915,
+            "f1": 0.8335,
+            "support": 1765
+          },
+          "netral": {
+            "precision": 0.0323,
+            "recall": 0.027,
+            "f1": 0.0294,
+            "support": 37
+          },
+          "negatif": {
+            "precision": 0.8743,
+            "recall": 0.9321,
+            "f1": 0.9023,
+            "support": 2783
+          }
+        },
+        "confusion_matrix_rows_true_cols_pred": [
+          [
+            1397,
+            14,
+            354
+          ],
+          [
+            17,
+            1,
+            19
+          ],
+          [
+            173,
+            16,
+            2594
+          ]
+        ],
+        "confusion_matrix_labels": [
+          "positif",
+          "netral",
+          "negatif"
+        ],
+        "neutral_binary": {
+          "precision": 0.0323,
+          "recall": 0.027,
+          "f1": 0.0294,
+          "support_neutral": 37,
+          "predicted_neutral": 31,
+          "correct_neutral": 1
+        }
+      },
+      "neutral_pool_oof": {
+        "n": 306,
+        "accuracy": 0.7974,
+        "macro_f1": 0.3518,
+        "weighted_f1": 0.8044,
+        "per_class": {
+          "positif": {
+            "precision": 0.0488,
+            "recall": 1.0,
+            "f1": 0.093,
+            "support": 2
+          },
+          "netral": {
+            "precision": 0.2,
+            "recall": 0.027,
+            "f1": 0.0476,
+            "support": 37
+          },
+          "negatif": {
+            "precision": 0.9269,
+            "recall": 0.9026,
+            "f1": 0.9146,
+            "support": 267
+          }
+        },
+        "confusion_matrix_rows_true_cols_pred": [
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            17,
+            1,
+            19
+          ],
+          [
+            22,
+            4,
+            241
+          ]
+        ],
+        "confusion_matrix_labels": [
+          "positif",
+          "netral",
+          "negatif"
+        ],
+        "neutral_binary": {
+          "precision": 0.2,
+          "recall": 0.027,
+          "f1": 0.0476,
+          "support_neutral": 37,
+          "predicted_neutral": 5,
+          "correct_neutral": 1
+        },
+        "note": "OOF pada 305 kandidat netral yang dikoreksi; distribusi tidak representatif, hanya untuk melihat deteksi netral."
+      }
+    },
+    "logreg_word_char": {
+      "pilot_text_test": {
+        "n": 300,
+        "accuracy": 0.8133,
+        "macro_f1": 0.5357,
+        "weighted_f1": 0.7871,
+        "per_class": {
+          "positif": {
+            "precision": 0.5506,
+            "recall": 0.9608,
+            "f1": 0.7,
+            "support": 51
+          },
+          "netral": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 28
+          },
+          "negatif": {
+            "precision": 0.933,
+            "recall": 0.8824,
+            "f1": 0.907,
+            "support": 221
+          }
+        },
+        "confusion_matrix_rows_true_cols_pred": [
+          [
+            49,
+            0,
+            2
+          ],
+          [
+            16,
+            0,
+            12
+          ],
+          [
+            24,
+            2,
+            195
+          ]
+        ],
+        "confusion_matrix_labels": [
+          "positif",
+          "netral",
+          "negatif"
+        ],
+        "neutral_binary": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support_neutral": 28,
+          "predicted_neutral": 2,
+          "correct_neutral": 0
+        }
+      },
+      "cv_grouped_5fold": {
+        "n": 4585,
+        "accuracy": 0.8718,
+        "macro_f1": 0.5895,
+        "weighted_f1": 0.8705,
+        "per_class": {
+          "positif": {
+            "precision": 0.8739,
+            "recall": 0.8051,
+            "f1": 0.8381,
+            "support": 1765
+          },
+          "netral": {
+            "precision": 0.0294,
+            "recall": 0.027,
+            "f1": 0.0282,
+            "support": 37
+          },
+          "negatif": {
+            "precision": 0.8803,
+            "recall": 0.9253,
+            "f1": 0.9022,
+            "support": 2783
+          }
+        },
+        "confusion_matrix_rows_true_cols_pred": [
+          [
+            1421,
+            13,
+            331
+          ],
+          [
+            17,
+            1,
+            19
+          ],
+          [
+            188,
+            20,
+            2575
+          ]
+        ],
+        "confusion_matrix_labels": [
+          "positif",
+          "netral",
+          "negatif"
+        ],
+        "neutral_binary": {
+          "precision": 0.0294,
+          "recall": 0.027,
+          "f1": 0.0282,
+          "support_neutral": 37,
+          "predicted_neutral": 34,
+          "correct_neutral": 1
+        }
+      },
+      "neutral_pool_oof": {
+        "n": 306,
+        "accuracy": 0.781,
+        "macro_f1": 0.3447,
+        "weighted_f1": 0.7955,
+        "per_class": {
+          "positif": {
+            "precision": 0.0417,
+            "recall": 1.0,
+            "f1": 0.08,
+            "support": 2
+          },
+          "netral": {
+            "precision": 0.3333,
+            "recall": 0.027,
+            "f1": 0.05,
+            "support": 37
+          },
+          "negatif": {
+            "precision": 0.9255,
+            "recall": 0.8839,
+            "f1": 0.9042,
+            "support": 267
+          }
+        },
+        "confusion_matrix_rows_true_cols_pred": [
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            17,
+            1,
+            19
+          ],
+          [
+            29,
+            2,
+            236
+          ]
+        ],
+        "confusion_matrix_labels": [
+          "positif",
+          "netral",
+          "negatif"
+        ],
+        "neutral_binary": {
+          "precision": 0.3333,
+          "recall": 0.027,
+          "f1": 0.05,
+          "support_neutral": 37,
+          "predicted_neutral": 3,
+          "correct_neutral": 1
+        },
+        "note": "OOF pada 305 kandidat netral yang dikoreksi; distribusi tidak representatif, hanya untuk melihat deteksi netral."
+      }
+    }
+  },
+  "v1_diagnostic_baseline": {
+    "metrics": {
+      "n": 300,
+      "accuracy": 0.8433,
+      "macro_f1": 0.5566,
+      "weighted_f1": 0.8093,
+      "per_class": {
+        "positif": {
+          "precision": 0.6049,
+          "recall": 0.9608,
+          "f1": 0.7424,
+          "support": 51
+        },
+        "netral": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 28
+        },
+        "negatif": {
+          "precision": 0.9315,
+          "recall": 0.9231,
+          "f1": 0.9273,
+          "support": 221
+        }
+      },
+      "confusion_matrix_rows_true_cols_pred": [
+        [
+          49,
+          0,
+          2
+        ],
+        [
+          15,
+          0,
+          13
+        ],
+        [
+          17,
+          0,
+          204
+        ]
+      ],
+      "confusion_matrix_labels": [
+        "positif",
+        "netral",
+        "negatif"
+      ]
+    },
+    "predicted_distribution": {
+      "positif": 81,
+      "netral": 0,
+      "negatif": 219
+    }
+  },
+  "notes": [
+    "Label netral 305 teks berasal dari pembacaan isi ulasan, bukan rating.",
+    "Test set resmi 1.242 baris tidak dipakai dan tidak diubah.",
+    "Uji pilot 300 adalah diagnostik berbasis teks, bukan skor resmi.",
+    "CV memakai StratifiedGroupKFold agar teks duplikat tidak bocor.",
+    "Distribusi 305 kandidat netral tidak representatif populasi."
+  ]
+}

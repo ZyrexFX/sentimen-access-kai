@@ -1,0 +1,142 @@
+{
+  "status": "passed",
+  "executed_at": "2026-11-04T02:48:57Z",
+  "base_url": "http://127.0.0.1:8000",
+  "environment": {
+    "admin_username": "admin",
+    "app_env": "development"
+  },
+  "scenarios": [
+    {
+      "id": "S01",
+      "name": "Health check melaporkan DB dan model siap",
+      "status": "pass",
+      "detail": "status=ok, database=connected, model=linear_svc-v1"
+    },
+    {
+      "id": "S02",
+      "name": "OpenAPI mendokumentasikan seluruh endpoint wajib",
+      "status": "pass",
+      "detail": "12 path wajib terdokumentasi"
+    },
+    {
+      "id": "S03",
+      "name": "Prediksi publik valid mengembalikan label dan probabilitas",
+      "status": "pass",
+      "detail": "label=positif, confidence=0.7125"
+    },
+    {
+      "id": "S04",
+      "name": "Prediksi menolak teks kurang dari 3 karakter",
+      "status": "pass",
+      "detail": "HTTP 422, pesan 'Teks minimal 3 karakter.'"
+    },
+    {
+      "id": "S05",
+      "name": "Prediksi menolak teks lebih dari 1.000 karakter",
+      "status": "pass",
+      "detail": "HTTP 422, pesan 'Teks maksimal 1.000 karakter.'"
+    },
+    {
+      "id": "S06",
+      "name": "Login admin berhasil dan token berlaku 8 jam",
+      "status": "pass",
+      "detail": "token bearer, role=admin, expires_in=28800"
+    },
+    {
+      "id": "S07",
+      "name": "Login dengan kata sandi salah ditolak",
+      "status": "pass",
+      "detail": "HTTP 401, pesan Indonesia yang diharapkan"
+    },
+    {
+      "id": "S08",
+      "name": "Endpoint terlindungi menolak permintaan tanpa token",
+      "status": "pass",
+      "detail": "HTTP 401, token wajib"
+    },
+    {
+      "id": "S09",
+      "name": "Endpoint terlindungi menolak token palsu",
+      "status": "pass",
+      "detail": "HTTP 401, token palsu ditolak"
+    },
+    {
+      "id": "S10",
+      "name": "Daftar ulasan mengembalikan 6.207 baris terpaginasi",
+      "status": "pass",
+      "detail": "total=6207, halaman pertama 20 baris"
+    },
+    {
+      "id": "S11",
+      "name": "Filter label negatif hanya mengembalikan negatif",
+      "status": "pass",
+      "detail": "total=3281, semua baris negatif"
+    },
+    {
+      "id": "S12",
+      "name": "Pencarian 'tiket' + negatif mengembalikan 1.206 ulasan",
+      "status": "pass",
+      "detail": "total=1206 untuk 'tiket' + negatif"
+    },
+    {
+      "id": "S13",
+      "name": "Filter label tidak valid ditolak dengan pesan jelas",
+      "status": "pass",
+      "detail": "HTTP 400, label tidak valid ditolak"
+    },
+    {
+      "id": "S14",
+      "name": "Paginasi ulasan konsisten dan tidak tumpang tindih",
+      "status": "pass",
+      "detail": "page_size=5, total_pages=1242, halaman unik"
+    },
+    {
+      "id": "S15",
+      "name": "Prediksi massal CSV memproses baris valid dan mencatat baris gagal",
+      "status": "pass",
+      "detail": "4 baris: 3 berhasil, 1 gagal (teks 'OK')"
+    },
+    {
+      "id": "S16",
+      "name": "Prediksi massal menolak CSV tanpa kolom 'text'",
+      "status": "pass",
+      "detail": "HTTP 400, kolom 'text' wajib"
+    },
+    {
+      "id": "S17",
+      "name": "Prediksi massal mewajibkan token admin",
+      "status": "pass",
+      "detail": "HTTP 401 tanpa token"
+    },
+    {
+      "id": "S18",
+      "name": "Ringkasan statistik cocok dengan basis data",
+      "status": "pass",
+      "detail": "total=6207, distribusi={'positif': 2403, 'netral': 523, 'negatif': 3281}, rata-rata rating=2.74"
+    },
+    {
+      "id": "S19",
+      "name": "Tren bulanan konsisten dan mencakup seluruh ulasan",
+      "status": "pass",
+      "detail": "12 bulan, jumlah=6207"
+    },
+    {
+      "id": "S20",
+      "name": "Info model menampilkan metrik sebenarnya dan keterbatasan",
+      "status": "pass",
+      "detail": "linear_svc v1, CV=0.6001, test macro-F1=0.5635, 3 model dibandingkan"
+    }
+  ],
+  "summary": {
+    "total": 20,
+    "passed": 20,
+    "failed": 0
+  },
+  "cleanup": {
+    "baseline_predictions": 0,
+    "created_during_test": 4,
+    "deleted": 4,
+    "remaining_new_predictions": 0
+  }
+}

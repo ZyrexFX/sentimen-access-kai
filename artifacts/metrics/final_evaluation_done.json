@@ -1,0 +1,6 @@
+{
+  "evaluated_at": "2026-11-02T12:15:49+07:00",
+  "test_size": 1242,
+  "best_model": "linear_svc",
+  "note": "Data uji hanya boleh dievaluasi sekali sesuai PRD."
+}
